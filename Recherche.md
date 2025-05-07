@@ -1,1 +1,9 @@
-Ergebnisse diverser Recherchen
+# Generelle Ansätze
+
+# Embeddings
+
+# Scoring Methoden
+
+# Modelle
+
+# Ontologien
