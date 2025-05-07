@@ -1,1 +1,1 @@
-Welcome to the cvmatcher wiki!
+Wiki des Projekts "CV-Matcher"
