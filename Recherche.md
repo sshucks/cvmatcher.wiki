@@ -11,7 +11,9 @@ TBC
 TBC
 
 # Ontologien
-## ESCO (https://esco.ec.europa.eu/de)
+## ESCO 
+(https://esco.ec.europa.eu/de)
+
 "European Skills, Competences, Qualifications and Occupations" ist eine Ontologie für den europäischen Arbeitsmarkt. Sie ist aus 3 Säulen aufgebaut:
 * Berufe
 * Fähigkeiten und Kompetenzen
