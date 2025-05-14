@@ -80,7 +80,16 @@ Die menschliche Evaluation mit realen Lebensläufen und HR-Experten bestätigte 
 
 ## Bert Modell 
 [Enhancing Job Matching Through Natural  Language Processing: A BERT-based Approach](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10939860)
+Basierend auf diesem Artikel sind die folgenden nützlichen Informationen über BERT enthalten:
 
+Verbesserung des Sprachverständnisses im Kontext: BERT verbessert die Fähigkeit von Maschinen, Sprache im Kontext zu verstehen.
+Training auf großen Textmengen: BERT wurde auf riesigen Textmengen trainiert, was ihm ermöglicht, komplexe Details der Sprache zu erfassen.
+Vielseitige Anwendungen in NLP: Diese Eigenschaft macht BERT sehr vielseitig für verschiedene Aufgaben der Verarbeitung natürlicher Sprache.
+Anpassungsfähigkeit und überlegene Leistung: Die Hauptstärke von BERT liegt in seiner Anpassungsfähigkeit an spezifische Bedürfnisse, was eine überlegene Leistung in zielgerichteten Anwendungen ermöglicht. Diese Anpassungsfähigkeit unterscheidet es von vielen anderen Algorithmen.
+Präzise Übereinstimmung in Stellenempfehlungssystemen: In Stellenempfehlungssystemen liefert BERT eine präzise Übereinstimmung, indem es Stellenbeschreibungen und Benutzerlebensläufe mithilfe von Deep-Learning-Modellen in semantisch bedeutungsvolle Darstellungen kodiert, wodurch die Relevanz und Qualität von Stellenempfehlungen verbessert wird.
+Überlegene Leistung in der Bewertung: Im Vergleich zu den Techniken der Kosinus-Ähnlichkeit und der Jaccard-Ähnlichkeit in diesem Artikel hat BERT eine insgesamt überlegene Leistung gezeigt. Seine hohe Recall-Rate und sein F1-Score unterstreichen seine überlegene Fähigkeit, die ähnlichsten Entitäten genau zu identifizieren. Das hochmoderne kontextbezogene Verständnis und die Darstellung von BERT machen es zur effektivsten Methode zur Bewertung der Textähnlichkeit.
+
+Verwendung in personalisierten Stellenempfehlungen: Das in diesem Artikel vorgestellte System verwendet BERT, um personalisierte Stellenempfehlungen auf der Grundlage von Lebenslaufdaten und Trends in Stellenbeschreibungen zu geben.
 
 ## Vergleich der Modelle Bert Modell und JobBert, SkillBert, CareerBert
 
