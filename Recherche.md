@@ -7,6 +7,7 @@ TBC
 [SKILLBERT: "SKILLING" THE BERT TO CLASSIFY  SKILLS!](https://openreview.net/pdf?id=TaUJl6Kt3rW)
 
 Basierend auf dem gelesenen Paper bin ich zu folgenden Ergebnissen gekommen:
+
 **Aktuell verwendetes Modell**
 Modell: bert-base-german-cased
 
