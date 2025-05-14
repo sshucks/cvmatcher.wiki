@@ -25,3 +25,5 @@ Die einzelnen Säulen werden mit hierarchischen Taxonomien beschrieben. Bsp. Ber
     * 2133 - Umweltwissenschaftler
 
 Zu jedem Beruf werden Fähigkeiten und Kompetenzen verlinkt, die zum Ausüben des Berufs erforderlich sind. Außerdem gibt es zu jedem Beruf alternative Bezeichnungen die das Zuordnen erleichtern.
+
+Jeder Beruf / jeder Skill wird durch eine URI identifiziert wodurch eine Sprachunabhängigkeit besteht. Es gibt zu jeder Entity in jeder der 24 europäischen Sprachen ein label.
