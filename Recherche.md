@@ -65,11 +65,11 @@ O*Net ist eine US-amerikanische Ontologie für den Arbeitsmarkt. Es ist untertei
 * **Workforce Characteristics** (Variables that define and describe the general characteristics of occupations that may influence occupational requirements)
 * **Occupation-Specific Information** (Variables or other Content Model elements of selected or specific occupations)
 
-## ESCO vs O*NET
-ESCO beschränkt sich hauptsächlich auf die Kompetenzen und Skills, während O*NET auch weitere Faktoren wie bspw. Interessen oder Arbeitsstil miteinbezieht. O*NET ist daher vielfältiger, was in unserem Rahmen jedoch nicht unbedingt erforderlich ist.
+## ESCO vs O\*NET
+ESCO beschränkt sich hauptsächlich auf die Kompetenzen und Skills, während O\*NET auch weitere Faktoren wie bspw. Interessen oder Arbeitsstil miteinbezieht. O\*NET ist daher vielfältiger, was in unserem Rahmen jedoch nicht unbedingt erforderlich ist.
 
-ESCO ist für Europa entwickelt, O*NET für USA, die Prioritäten und Anforderungen könnten hierbei abweichen.
+ESCO ist für Europa entwickelt, O\*NET für die USA, die Prioritäten und Anforderungen könnten hierbei abweichen.
 
-ESCO unterstützt 27 Sprachen, O*NET gibt es nur in Englisch
+ESCO unterstützt 27 Sprachen, O\*NET gibt es nur in Englisch
 
-Es wurde ein Mapping von ESCO zu O*NET entwickelt, wo zu jedem ESCO Beruf mindestens ein O*NET Beruf gemappt wurde. Hiermit wäre es auch möglich beide Ontologien zu verwenden. Bspw. zuerst ESCO für die Sprachen-Inklusivität und dann Mapping zu O*NET für erweiterte Eigenschaften und Anforderungen.
+Es wurde ein Mapping von ESCO zu O\*NET entwickelt, wo zu jedem ESCO Beruf mindestens ein O\*NET Beruf gemappt wurde. Hiermit wäre es auch möglich beide Ontologien zu verwenden. Bspw. zuerst ESCO für die Sprachen-Inklusivität und dann Mapping zu O\*NET für erweiterte Eigenschaften und Anforderungen.
