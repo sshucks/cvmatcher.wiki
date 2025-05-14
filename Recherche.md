@@ -45,6 +45,9 @@ Das JobBERT-Modell besteht aus einem BERT-basierten Encoder, der Vektorrepräsen
 Der Artikel zeigt, dass JobBERT bei der Aufgabe der Normalisierung von Stellentiteln zu erheblichen Verbesserungen im Vergleich zur Verwendung generischer Satz-Encoder führt. Die Autoren haben auch einen neuen Evaluierungs-Benchmark für die Normalisierung von Stellentiteln veröffentlicht, um Vergleiche und Benchmarking verschiedener Methoden zu ermöglichen.   
 
 Zusammenfassend lässt sich sagen, dass JobBERT eine effektive und effiziente Lösung für das Problem der Normalisierung von Stellentiteln bietet, die durch das Verständnis der mit den Berufen verbundenen Fähigkeiten und die Verwendung von Distant Supervision die Einschränkungen früherer Methoden überwindet.
+## CareerBert
+
+## Bert Modell 
 
 ## Comparison of Bert Model and JobBert, SkillBert, CareerBert Models
 
