@@ -2,7 +2,30 @@
 TBC
 
 # Embeddings
-TBC
+# SkillBERT
+**Quelle**:
+[SKILLBERT: "SKILLING" THE BERT TO CLASSIFY  SKILLS!](https://openreview.net/pdf?id=TaUJl6Kt3rW)
+
+Basierend auf dem gelesenen Paper bin ich zu folgenden Ergebnissen gekommen:
+**Aktuell verwendetes Modell**
+Modell: bert-base-german-cased
+
+Typ: Allgemeines Sprachmodell
+
+Limitation: Nicht spezialisiert auf berufliche oder skill-bezogene Daten → geringere Genauigkeit
+
+SkillBERT – Spezielles BERT-Modell für Jobdaten
+Trainiert auf: 700.000 Jobanzeigen & 2.997 individuelle Skills
+
+Ziel: Zuordnung von Skills zu 40 Kompetenzgruppen
+
+Vorteile:
+
+Höhere Genauigkeit bei der Klassifikation von beruflichen Fähigkeiten
+
+Berücksichtigt auch „Core“ vs. „Fringe“ Skills
+
+Unterstützt durch zusätzliche Features wie Ähnlichkeitswerte und Clustering
 
 # Scoring Methoden
 TBC
