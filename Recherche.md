@@ -16,6 +16,8 @@ eigens-trainierte embeddings verbessern den score nur bei bereits bekannten cvs
 https://huggingface.co/jjzha/esco-xlm-roberta-large
 
 ## LLMs (Mixtral (8x7B))
+https://www.ijcai.org/proceedings/2024/1011.pdf
+
 Workflow mit ESCOXLM-R und Mistral LLM
 
 ![image](https://github.com/user-attachments/assets/9c89b87b-ccf9-4993-8ff7-137f9204a2fb)
