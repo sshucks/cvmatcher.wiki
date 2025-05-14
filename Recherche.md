@@ -46,6 +46,15 @@ Der Artikel zeigt, dass JobBERT bei der Aufgabe der Normalisierung von Stellenti
 
 Zusammenfassend lässt sich sagen, dass JobBERT eine effektive und effiziente Lösung für das Problem der Normalisierung von Stellentiteln bietet, die durch das Verständnis der mit den Berufen verbundenen Fähigkeiten und die Verwendung von Distant Supervision die Einschränkungen früherer Methoden überwindet.
 
+## Comparison of Bert Model and JobBert, SkillBert, CareerBert Models
+
+
+
+
+
+
+
+
 # Scoring Methoden
 TBC
 
