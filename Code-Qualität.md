@@ -1,5 +1,5 @@
 # Sicherstellung der Codequalität in Python-Projekten
-Ein robuster Ansatz zur Sicherstellung der Codequalität in Python-Projekten umfasst mehrere Schlüsselbereiche, die von der Klarheit einzelner Methoden bis zur übergeordneten Organisation des Projekts reichen. Durch die konsequente Anwendung von Richtlinien für Methoden-Signaturen, Kommentare, Docstrings und die Projektstruktur legst du ein solides Fundament für wartbaren und verständlichen Code.
+Ein robuster Ansatz zur Sicherstellung der Codequalität in Python-Projekten umfasst mehrere Schlüsselbereiche, die von der Klarheit einzelner Methoden bis zur übergeordneten Organisation des Projekts reichen. Die konsequente Anwendung von Richtlinien für Methoden-Signaturen, Kommentare, Docstrings und die Projektstruktur legen ein solides Fundament für wartbaren und verständlichen Code.
 
 ## Sprache des Codes
 Obwohl das Projekt in deutscher Sprache organisiert ist und die Hauptsprache aller Projektpartner ebenfalls Deutsch ist, soll der Code und jegliche verbundene Dokumentation auf English gehalten werden. Grund dafür ist einerseits der industrielle Standard, aber auch die Ausrichtung von manchen Tools auf die englische Sprache
@@ -8,13 +8,14 @@ Obwohl das Projekt in deutscher Sprache organisiert ist und die Hauptsprache all
 Klare und präzise Methoden-Signaturen sind entscheidend für die Verständlichkeit und Nutzbarkeit von Funktionen und Methoden. Achte auf folgende Punkte:
 
 ### Typ-Annotationen: 
-Verwende Typ-Annotationen (PEP 484) für alle Argumente und den Rückgabewert. Dies verbessert die Lesbarkeit und ermöglicht statische Typprüfung mit Tools wie MyPy:
+Verwende Typ-Annotationen [(PEP 484)](https://peps.python.org/pep-0484/) für alle Argumente und den Rückgabewert. Dies verbessert die Lesbarkeit und ermöglicht statische Typprüfung:
 
 ```
 def calculate_sum(numbers: list[int]) -> int:
     """DOCSTRING OMITTED"""
     return sum(numbers)
 ```
+In diesem Beispiel wurde einerseits der Typ der Input-Variable `numbers` als Liste von `int` definiert. Zudem wurde aber auch der Rückgabewert der Methode mit einem `int` festgelegt.
 
 ### Sprechende Namen: 
 Wähle deskriptive Namen für Methoden und deren Parameter, die ihre Funktion und den erwarteten Datentyp klar widerspiegeln. Vermeide Abkürzungen, die nicht allgemein verständlich sind.
@@ -29,10 +30,12 @@ def greet(name: str, message: str = "Hello") -> str:
 ```
 
 ### Konsistenz: 
-Halte dich an eine einheitliche Konvention für die Reihenfolge der Parameter (z.B. erforderliche Parameter zuerst, dann optionale).
+Halte dich an eine einheitliche Konvention für die Reihenfolge der Parameter, konkret: 
+1. erforderliche Parameter zuerst
+2. dann optionale Parameter
 
 
-## Richtlinien für Kommentare und Docstrings
+## Richtlinien für Docstrings
 Gut geschriebene Kommentare und Docstrings sind unerlässlich, um den Zweck, die Funktionsweise und die Nutzung von Code zu dokumentieren.
 
 Jedes Modul, jede Klasse, jede Funktion und jede Methode sollte einen Docstring haben (PEP 257).
@@ -72,3 +75,10 @@ def calculate_sum(numbers: list[]) -> int:
 
 ```
 
+## Richtlinien für Kommentare
+Verwende Kommentare (#) sparsam, um komplexen oder nicht-offensichtlichen Code zu erklären.
+
+Kommentare sollten erklären, warum etwas getan wird, nicht nur was.
+Halte Kommentare aktuell, wenn du den Code änderst. Veraltete Kommentare können irreführend sein.
+
+Vermeide offensichtliche Kommentare, die lediglich den Code wiederholen.
