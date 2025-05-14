@@ -1,5 +1,20 @@
 # Generelle Ansätze
-TBC
+## CV Retrieval System based on job description matching using hybrid word embeddings
+-	Verwendet vortrainierte embeddings (CBOW – Word2Vec)
+-	Trainiert eigene embeddings (domänenspezifischer Korpus)
+-	Angleichen der Dimensionen mit PCA auf die vortrainierten embeddings
+-	3 Methoden zum Kombinieren (Summe, gewichtete Summe, Selektion)
+Eigene embeddings wurden nur auf 5 verschiedene Jobs trainiert -> bei match mit solch einem Job -> eigens-trainierte embeddings, sonst vortrainierte embeddings
+
+eigens-trainierte embeddings verbessern den score nur bei bereits bekannten cvs
+
+
+## Vortrainiertes Modell auf ESCO:
+-	Multilingual
+-	Domänenspezifisch und somit leistungsstärker als einfache embeddings
+
+https://huggingface.co/jjzha/esco-xlm-roberta-large
+
 
 # Embeddings
 ## SkillBERT
