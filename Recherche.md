@@ -15,6 +15,14 @@ eigens-trainierte embeddings verbessern den score nur bei bereits bekannten cvs
 
 https://huggingface.co/jjzha/esco-xlm-roberta-large
 
+## LLMs (Mixtral (8x7B))
+Workflow mit ESCOXLM-R und Mistral LLM
+
+![image](https://github.com/user-attachments/assets/9c89b87b-ccf9-4993-8ff7-137f9204a2fb)
+
+LLM extrahiert Skills und Kompetenzen aus CVs, diese extrahierten Skills werden dann mit ESCOXLM-R gelabelt. Das Jobangebot wird direkt mit ESCOXLM-R gelabelt. Das Matching wird dann wieder vom LLM durchgeführt welches auch textuell die Bewertung beschreiben kann.
+Modell multilingual -> wurde hauptsächlich mit Englisch und Spanisch getestet.
+
 
 # Embeddings
 ## SkillBERT
