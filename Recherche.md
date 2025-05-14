@@ -64,6 +64,8 @@ Die menschliche Evaluation mit realen Lebensläufen und HR-Experten bestätigte 
 
 
 ## Bert Modell 
+[Enhancing Job Matching Through Natural  Language Processing: A BERT-based Approach](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10939860)
+
 
 ## Vergleich der Modelle Bert Modell und JobBert, SkillBert, CareerBert
 
