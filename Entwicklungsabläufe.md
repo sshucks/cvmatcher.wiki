@@ -22,7 +22,7 @@ Um Codeänderungen nachverfolgbar zu machen, werden Feature-Branches in der Rege
 ### Erstellen von Branches
 Für das Projekt **CVmatcher** wird definiert, dass die `main`-Branch als produktive Branch verwendet wird. Daher wird für die Entwicklung eine `dev`-Branch basierend auf der `main`-Branch erstellt. Für jedes Feature bzw. Bug-Fix (definiert in den Github Issues), wird basierend auf der `dev`-Branch eine Feature-Branch erstellt. 
 
-Am einfachsten kann eine neue Branch direkt aus einem Github Issue heraus erstellt werden. Dazu muss der Issue geöffnet werden. In der rechte Side-Bar, unter Development kann eine neue Branch erstellt werden. Der Name der Branch wird automatisch mit der ID und dem Titel des Issues ausgefüllt. Diese Konvention wird aufgrund der Nachverfolgbarkeit beibehalten. 
+Am einfachsten kann eine neue Branch direkt aus einem Github Issue heraus erstellt werden. Dazu muss der Issue geöffnet werden. In der rechte Side-Bar, unter Development kann eine neue Branch erstellt werden. Der Name der Branch wird automatisch mit der ID und dem Titel des Issues ausgefüllt. Diese Konvention kann prinzipiell beibehalten werden, sollte der Branch-Name jedoch zu lange sein, kann er gekürzt werden. Die ID sollte jedoch auf jeden Fall enthalten bleiben.
 
 **Wichtig:** Feature-Branch bitte immer basierend auf der `dev`-Branch erstellen.
 
