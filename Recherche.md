@@ -26,6 +26,25 @@ Höhere Genauigkeit bei der Klassifikation von beruflichen Fähigkeiten
 Berücksichtigt auch „Core“ vs. „Fringe“ Skills
 
 Unterstützt durch zusätzliche Features wie Ähnlichkeitswerte und Clustering
+## JobBERT
+[JobBERT:  Understanding Job Titles through Skills](https://arxiv.org/pdf/2109.09605)
+
+JobBERT ist ein neuronales Repräsentationsmodell, das entwickelt wurde, um Stellentitel zu verstehen und zu modellieren. Sein Hauptziel ist die Normalisierung von Stellentiteln; das heißt, Stellentitel in verschiedenen und nicht standardisierten Formaten in eine standardisierte und verständliche Form zu bringen. Dies ist für verschiedene HR-Prozesse (Personalwesen) wie Online-Rekrutierung, interne Organisation und Extraktion wertvoller Informationen sehr wichtig.   
+
+
+### Wie funktioniert es?
+
+JobBERT basiert auf der Annahme, dass Fähigkeiten die wesentlichen Komponenten sind, die eine Stelle definieren. Dieses Modell erstellt eine Vektorrepräsentation von Stellentiteln, indem es ein vortrainiertes Sprachmodell (wie BERT) mit Kookkurrenz-Informationen aus Fähigkeitslabels erweitert, die aus Stellenausschreibungen extrahiert wurden. Mit anderen Worten, JobBERT lernt, die Bedeutung eines Stellentitels durch die Fähigkeiten zu verstehen, die typischerweise mit dieser Stelle verbunden sind.   
+
+Ein wichtiges Merkmal von JobBERT ist die Verwendung des Distant Supervision-Ansatzes. Das bedeutet, dass das Modell nicht auf einem großen Datensatz mit manuell gelabelten Stellentiteln trainiert werden muss. Stattdessen werden vorhandene Stellenausschreibungen, die Titel und Beschreibungen von Fähigkeiten enthalten, verwendet, um einen automatischen Trainingsdatensatz zu erstellen.   
+
+Das JobBERT-Modell besteht aus einem BERT-basierten Encoder, der Vektorrepräsentationen von Stellentiteln erzeugt. Die Zuordnung eines Stellentitels zu standardisierten Titeln erfolgt basierend auf der Nähe im Vektorraum dieser Repräsentationen. Das Modell enthält auch einen Gating-Mechanismus, der es ihm ermöglicht, irrelevante Wörter im Stellentitel (wie z. B. Orte) zu ignorieren und wichtigeren Wörtern mehr Gewicht zu geben.   
+
+### Ergebnisse und Errungenschaften:
+
+Der Artikel zeigt, dass JobBERT bei der Aufgabe der Normalisierung von Stellentiteln zu erheblichen Verbesserungen im Vergleich zur Verwendung generischer Satz-Encoder führt. Die Autoren haben auch einen neuen Evaluierungs-Benchmark für die Normalisierung von Stellentiteln veröffentlicht, um Vergleiche und Benchmarking verschiedener Methoden zu ermöglichen.   
+
+Zusammenfassend lässt sich sagen, dass JobBERT eine effektive und effiziente Lösung für das Problem der Normalisierung von Stellentiteln bietet, die durch das Verständnis der mit den Berufen verbundenen Fähigkeiten und die Verwendung von Distant Supervision die Einschränkungen früherer Methoden überwindet.
 
 # Scoring Methoden
 TBC
