@@ -50,7 +50,7 @@ Zusammenfassend l√§sst sich sagen, dass JobBERT eine effektive und effiziente L√
 
 ## Bert Modell 
 
-## Comparison of Bert Model and JobBert, SkillBert, CareerBert Models
+## Vergleich der Modelle Bert Modell und JobBert, SkillBert, CareerBert
 
 
 
