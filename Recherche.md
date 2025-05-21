@@ -117,45 +117,46 @@ TBC
 # Modelle
 TBC
 
-# Ontologien
+# Ontologies
 ## ESCO 
 (https://esco.ec.europa.eu/de)
 
 "European Skills, Competences, Qualifications and Occupations" ist eine Ontologie für den europäischen Arbeitsmarkt. Sie ist aus 3 Säulen aufgebaut:
-* Berufe
-* Fähigkeiten und Kompetenzen
-* Qualifikationen
+* Occupations
+* Skills and competences
+* Qualifications
 
-Die einzelnen Säulen werden mit hierarchischen Taxonomien beschrieben. Bsp. Berufe:
+The individual pillars are described using hierarchical taxonomies. Example: Occupations:
 
-2 - Akademische Berufe
-* 21 - Naturwissenschaftler, Mathematiker und Ingenieure
-  * 213 - Biowissenschaftler
-    * 2133 - Umweltwissenschaftler
+2 - Academic occupations
+* 21 - Natural scientists, mathematicians and engineers
+  * 213 - Life scientists
+    * 2133 - Environmental scientists
 
-Zu jedem Beruf werden Fähigkeiten und Kompetenzen verlinkt, die zum Ausüben des Berufs erforderlich sind. Außerdem gibt es zu jedem Beruf alternative Bezeichnungen die das Zuordnen erleichtern.
+Skills and competences required to practice the profession are linked to each profession. There are also alternative labels for each profession that make it easier to assign them.
 
-Jeder Beruf / jeder Skill wird durch eine URI identifiziert wodurch eine Sprachunabhängigkeit besteht. Es gibt zu jeder Entity in jeder der 27 europäischen Sprachen ein label.
+Each occupation/skill is identified by a URI, making it language-independent. There is at least one label for each entity in each of the 27 European languages.
 
 ### Experiment
-Es wurde getestet wieviele Anstellungs Positionen aus den extrahierten Lebensläufen erkannt werden, bei Matching über genaue Übereinstimmung mit Zuhilfenahme der hiddenlabels und altlabels die über ESCO zu Verfügung gestellt werden. Hierbei wurde nur ein Achtel aller gesuchten Positionen erkannt (7/56). Die Synonyme von ESCO sind hierbei also nicht ausreichend 
+It was tested how many employment positions are recognized from the extracted CVs when matching via exact match with the help of the hiddenlabels and altlabels provided via ESCO. Only one eighth of all positions searched for were recognized (7/56). The synonyms from ESCO are therefore not sufficient here. 
 
 ## O*NET
 https://www.onetcenter.org/
 
-O*Net ist eine US-amerikanische Ontologie für den Arbeitsmarkt. Es ist unterteilt in 6 Kategorien:
+O*Net is a US ontology for the labor market. It is divided into 6 categories:
 * **Worker Characteristics** (Enduring characteristics that may influence both performance and the capacity to acquire knowledge and skills required for effective work performance)
-* **Worker Requirements** (Descriptors referring to work-related attributes acquired and/or developed through experience and education)
-* **Experience Requirements** (Requirements related to previous work activities and explicitly linked to certain types of work activities)
-* **Occupational Requirements** (A comprehensive set of variables or detailed elements that describe what various occupations require)
-* **Workforce Characteristics** (Variables that define and describe the general characteristics of occupations that may influence occupational requirements)
-* **Occupation-Specific Information** (Variables or other Content Model elements of selected or specific occupations)
+**Worker Requirements** (Descriptors referring to work-related attributes acquired and/or developed through experience and education)
+**Experience Requirements** (Requirements related to previous work activities and explicitly linked to certain types of work activities)
+**Occupational Requirements** (A comprehensive set of variables or detailed elements that describe what various occupations require)
+**Workforce Characteristics** (Variables that define and describe the general characteristics of occupations that may influence occupational requirements)
+**Occupation-Specific Information** (Variables or other Content Model elements of selected or specific occupations)
+
 
 ## ESCO vs O\*NET
-ESCO beschränkt sich hauptsächlich auf die Kompetenzen und Skills, während O\*NET auch weitere Faktoren wie bspw. Interessen oder Arbeitsstil miteinbezieht. O\*NET ist daher vielfältiger, was in unserem Rahmen jedoch nicht unbedingt erforderlich ist.
+ESCO is mainly limited to competences and skills, while O\*NET also includes other factors such as interests or working style. O\*NET is therefore more diverse, but this is not necessary in our context.
 
-ESCO ist für Europa entwickelt, O\*NET für die USA, die Prioritäten und Anforderungen könnten hierbei abweichen.
+ESCO is developed for Europe, O\*NET for the US, the priorities and requirements may differ.
 
-ESCO unterstützt 27 Sprachen, O\*NET gibt es nur in Englisch
+ESCO supports 27 languages, O\*NET is only available in English
 
-Es wurde ein Mapping von ESCO zu O\*NET entwickelt, wo zu jedem ESCO Beruf mindestens ein O\*NET Beruf gemappt wurde (https://esco.ec.europa.eu/en/about-esco/data-science-and-esco/crosswalk-between-esco-and-onet). Hiermit wäre es auch möglich beide Ontologien zu verwenden. Bspw. zuerst ESCO für die Sprachen-Inklusivität und dann Mapping zu O\*NET für erweiterte Eigenschaften und Anforderungen.
+A mapping from ESCO to O\*NET was developed, where at least one O\*NET profession was mapped to each ESCO profession (https://esco.ec.europa.eu/en/about-esco/data-science-and-esco/crosswalk-between-esco-and-onet). This would also make it possible to use both ontologies. For example, first ESCO for language inclusivity and then mapping to O\*NET for extended properties and requirements.
