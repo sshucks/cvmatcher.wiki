@@ -44,6 +44,7 @@ Average recall (probability of correctly identifying the language) of fasttext i
 Cld2 is a c++ library, but there is a python bindings library which makes it usable in python (pycld2).
 
 Own experiments, to try out pycld2:
+
 Easy to install (pip install pycld2), immediately worked, tested on 12 german cvs -> all correctly classified, takes basically no time (on my machine 0.26 ms per cv)
 
 
