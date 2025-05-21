@@ -43,8 +43,8 @@ pop weighted means recall for each language is multipled by [its number of speak
 Average recall (probability of correctly identifying the language) of fasttext is best in all pop weighted categories but its slower than cld2.
 Cld2 is a c++ library, but there is a python bindings library which makes it usable in python (pycld2).
 
-Own experiments, to calculate the speed of language detection of an average cv:
-pycld2 vs fasttext
+Own experiments, to try out pycld2:
+Easy to install (pip install pycld2), immediately worked, tested on 12 german cvs -> all correctly classified, takes basically no time (on my machine 0.26 ms per cv)
 
 
 ### Machine Translation
