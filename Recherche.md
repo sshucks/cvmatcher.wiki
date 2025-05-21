@@ -22,7 +22,7 @@ Workflow with ESCOXLM-R and Mistral LLM
 
 ![image](https://github.com/user-attachments/assets/9c89b87b-ccf9-4993-8ff7-137f9204a2fb)
 
-LLM extracts skills and competencies from CVs (https://arxiv.org/abs/2402.03832), these extracted skills are then labeled with ESCOXLM-R. The job offer is labeled directly with ESCOXLM-R. The matching is then carried out again by LLM, which can also describe the assessment textually.
+LLM extracts skills and competencies from CVs, these extracted skills are then labeled with ESCOXLM-R. The job offer is labeled directly with ESCOXLM-R. The matching is then carried out again by LLM, which can also describe the assessment textually.
 
 Multilingual model -> was mainly tested with English and Spanish.
 
@@ -117,6 +117,15 @@ Compared to cosine similarity and Jaccard similarity techniques (as mentioned in
 Use in Personalized Job Recommendations:
 The system presented in this article uses BERT to provide personalized job recommendations based on résumé data and trends in job descriptions.
 ## Comparison of Models: BERT vs. JobBERT, SkillBERT, CareerBERT
+[Hugging Face](https://huggingface.co/models)
+
+This site—Hugging Face’s Models Hub—provides a comprehensive catalog of pre-trained language models. You can browse every available model and view detailed metadata, including the languages each model supports. Based on the supported-language information listed there, I have created the comparison table above.
+
+
+
+
+
+![Screenshot 2025-05-21 143038](https://github.com/user-attachments/assets/a9cb0b2b-982e-4142-8e63-ec4a2d64122e)
 
 
 
