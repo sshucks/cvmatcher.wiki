@@ -27,51 +27,49 @@ LLM extracts skills and competencies from CVs, these extracted skills are then l
 Multilingual model -> was mainly tested with English and Spanish.
 
 
+
+
 # Embeddings
 ## SkillBERT
-**Quelle**:
+**Source**:
 [SKILLBERT: "SKILLING" THE BERT TO CLASSIFY  SKILLS!](https://openreview.net/pdf?id=TaUJl6Kt3rW)
 
-Basierend auf dem gelesenen Paper bin ich zu folgenden Ergebnissen gekommen:
+Currently Used Model
+Model: bert-base-german-cased
+Type: General-purpose language model
+Limitation: Not specialized in professional or skill-related data → lower accuracy
 
-**Aktuell verwendetes Modell**
-Modell: bert-base-german-cased
+SkillBERT – Specialized BERT Model for Job Data
+Trained on: 700,000 job postings & 2,997 individual skills
+Goal: Mapping skills to 40 competence groups
 
-Typ: Allgemeines Sprachmodell
+Advantages:
 
-Limitation: Nicht spezialisiert auf berufliche oder skill-bezogene Daten → geringere Genauigkeit
+Higher accuracy in classifying professional skills
 
-SkillBERT – Spezielles BERT-Modell für Jobdaten
-Trainiert auf: 700.000 Jobanzeigen & 2.997 individuelle Skills
+Differentiates between “core” and “fringe” skills
 
-Ziel: Zuordnung von Skills zu 40 Kompetenzgruppen
+Supported by additional features such as similarity scores and clustering
 
-Vorteile:
 
-Höhere Genauigkeit bei der Klassifikation von beruflichen Fähigkeiten
 
-Berücksichtigt auch „Core“ vs. „Fringe“ Skills
-
-Unterstützt durch zusätzliche Features wie Ähnlichkeitswerte und Clustering
 ## JobBERT
 [JobBERT:  Understanding Job Titles through Skills](https://arxiv.org/pdf/2109.09605)
+JobBERT is a neural representation model designed to understand and model job titles.
+Its main goal is the normalization of job titles—that is, converting various, often non-standardized job title formats into a standardized and comprehensible form. This is highly valuable for various HR processes such as online recruitment, internal organization, and the extraction of meaningful information.
 
-JobBERT ist ein neuronales Repräsentationsmodell, das entwickelt wurde, um Stellentitel zu verstehen und zu modellieren. Sein Hauptziel ist die Normalisierung von Stellentiteln; das heißt, Stellentitel in verschiedenen und nicht standardisierten Formaten in eine standardisierte und verständliche Form zu bringen. Dies ist für verschiedene HR-Prozesse (Personalwesen) wie Online-Rekrutierung, interne Organisation und Extraktion wertvoller Informationen sehr wichtig.   
+How does it work?
+JobBERT is based on the assumption that skills are the essential components that define a job. The model creates vector representations of job titles by enhancing a pre-trained language model (such as BERT) with co-occurrence information from skill labels extracted from job postings. In other words, JobBERT learns to understand the meaning of a job title through the skills typically associated with that position.
 
+A key feature of JobBERT is the use of a distant supervision approach. This means the model doesn’t require a large dataset of manually labeled job titles for training. Instead, existing job postings that contain job titles and skill descriptions are used to automatically generate training data.
 
-### Wie funktioniert es?
+The JobBERT model consists of a BERT-based encoder that generates vector representations of job titles. The mapping of a job title to standardized titles is based on proximity within the vector space of these representations. The model also includes a gating mechanism that allows it to ignore irrelevant words in the job title (such as locations) and assign more weight to the important ones.
 
-JobBERT basiert auf der Annahme, dass Fähigkeiten die wesentlichen Komponenten sind, die eine Stelle definieren. Dieses Modell erstellt eine Vektorrepräsentation von Stellentiteln, indem es ein vortrainiertes Sprachmodell (wie BERT) mit Kookkurrenz-Informationen aus Fähigkeitslabels erweitert, die aus Stellenausschreibungen extrahiert wurden. Mit anderen Worten, JobBERT lernt, die Bedeutung eines Stellentitels durch die Fähigkeiten zu verstehen, die typischerweise mit dieser Stelle verbunden sind.   
+Results and Achievements:
+The paper shows that JobBERT leads to significant improvements in the task of job title normalization compared to using generic sentence encoders. The authors have also introduced a new evaluation benchmark for job title normalization, enabling comparison and benchmarking of different methods.
 
-Ein wichtiges Merkmal von JobBERT ist die Verwendung des Distant Supervision-Ansatzes. Das bedeutet, dass das Modell nicht auf einem großen Datensatz mit manuell gelabelten Stellentiteln trainiert werden muss. Stattdessen werden vorhandene Stellenausschreibungen, die Titel und Beschreibungen von Fähigkeiten enthalten, verwendet, um einen automatischen Trainingsdatensatz zu erstellen.   
+In summary, JobBERT provides an effective and efficient solution to the problem of job title normalization. By understanding the skills associated with professions and using distant supervision, it overcomes the limitations of previous methods.
 
-Das JobBERT-Modell besteht aus einem BERT-basierten Encoder, der Vektorrepräsentationen von Stellentiteln erzeugt. Die Zuordnung eines Stellentitels zu standardisierten Titeln erfolgt basierend auf der Nähe im Vektorraum dieser Repräsentationen. Das Modell enthält auch einen Gating-Mechanismus, der es ihm ermöglicht, irrelevante Wörter im Stellentitel (wie z. B. Orte) zu ignorieren und wichtigeren Wörtern mehr Gewicht zu geben.   
-
-### Ergebnisse und Errungenschaften:
-
-Der Artikel zeigt, dass JobBERT bei der Aufgabe der Normalisierung von Stellentiteln zu erheblichen Verbesserungen im Vergleich zur Verwendung generischer Satz-Encoder führt. Die Autoren haben auch einen neuen Evaluierungs-Benchmark für die Normalisierung von Stellentiteln veröffentlicht, um Vergleiche und Benchmarking verschiedener Methoden zu ermöglichen.   
-
-Zusammenfassend lässt sich sagen, dass JobBERT eine effektive und effiziente Lösung für das Problem der Normalisierung von Stellentiteln bietet, die durch das Verständnis der mit den Berufen verbundenen Fähigkeiten und die Verwendung von Distant Supervision die Einschränkungen früherer Methoden überwindet.
 ## CareerBert
 [CareerBERT: Matching resumes to ESCO jobs ](https://pdf.sciencedirectassets.com/271506/1-s2.0-S0957417425X00075/1-s2.0-S0957417425006657/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEF0aCXVzLWVhc3QtMSJHMEUCIGeVKCNlcykDLrVWYvcQCt5xr39C46ncBjQPHwH99grDAiEA63K1oOAmRvh41A2DmhGOXyNdY6g9gjyC2%2FE6EdMGIbEqswUIFhAFGgwwNTkwMDM1NDY4NjUiDOfmiGe9Cuph0JydDyqQBQebq%2BRgMNRgreewvG6qpWSAde9RlQwvz7C6QGy9g5NvwycDZJMW89LiD5AUvIFDSCuWTEBUGAavWVX6ry9OFWliENLfFN0BufVz%2Fxwhr2GehueaGJtJu%2BDJo3FWmkOycWCMcX69OKXDxH1kia%2FW0RXuV569GqYdDq3hmgqx5L02hZkwaEWOWVkrqgm4as%2BOS0P9EL6C4GezakyKUXY6tXVqRHUNiRntBBkgSGkrQJXT2gMy8Yq%2BaNQI4GgojvImPjpH9DXYs4%2BC%2B%2FRJhMYJeRW9RzoVR3BZgDcdNjBOcQAB0e4wol6yDqtl06My4LKJ8yAgkoANbj56g2SlAxiHx8tC04GsOqwh63sJ6poUco%2BL3qGJN8VtuK2W%2Fq%2FQC%2BKvTgoqI12b5alszIFsjIppQjLj7Nuf7aebgCF7%2FkdbUzcuiFY69OjA0cv57dqZeZ2SALK92sw0k9PiLS1yuSLx5oR0Yqz7oigVjlVCJpl36oFuoeHcqaWXvWXK0%2FQdZRqSFhc6ABm1IIdaYVa4MHvp0couJrU2bUU47iiUyIYkqc4IZbMKOlIkE%2BncE1LfrxrS70SAOdbImVIDr3Bc3BWkihyQYoJIqDD2kZTMsOxvFSGBdiGllw0FyQnCFGjmyCLMJl1OK6KItUpxixf%2BRZ7zFfo1BA2Z9KXlC%2FUpu6UTqd6uJ6Nj%2Fn5DFUy9G1cagYssQ8o8jrCYkP1SDlMVBE04ARMnarvnh4b7s0VIYkyQlNs5zb61B1jsR%2Fc5akJd8u1%2Bpwt1gkkmkXBbhvcx1GdnXsHukuvcPS4szeV6BMTKcaM%2BeOop1ZpS30Ajjif9wvqvv5Yl8PakDh03L0CLvShtOerZ2cvwcI52GHyCcUOWajNzMIicksEGOrEB1XRdrK39BPLF0yeO%2F0qCnyUwQdjScCRZmhPGrZCb6fQXEgWCBKfNeFs5LvRDuSjWO6jyXktc0h8QAqsmubmReZ18WxOZgMSJEpOaYgqFXGqJMjbm9boQ2b1eB%2FMKPaL4jXriMh68xPT%2FiXfa7n480jiFXoBJgpIgMMlml6a3fJGVCuZEfB2rUcjnIJh5OZ5H0EkpWANqejHDT5nr3mRY5utihgI9tfiGeFghCkgEL5sS&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250514T135925Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYWIPG7YHC%2F20250514%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=97c0f9e112d85c80ec64f1f836e730218312ccfd97bb2a46850d4023691d6323&hash=f4932f780df4ae68d63b3ce70e15a905411b33b20b087cb4e2fde5ec8d807685&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0957417425006657&tid=spdf-e61186a7-3be3-413a-adde-a6049d2d6708&sid=b65061724671a34f551bd13603948d771881gxrqb&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=011358560604040654&rr=93faea7eee7c5baa&cc=at)
 
