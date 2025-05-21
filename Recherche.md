@@ -22,7 +22,7 @@ Workflow with ESCOXLM-R and Mistral LLM
 
 ![image](https://github.com/user-attachments/assets/9c89b87b-ccf9-4993-8ff7-137f9204a2fb)
 
-LLM extracts skills and competencies from CVs, these extracted skills are then labeled with ESCOXLM-R. The job offer is labeled directly with ESCOXLM-R. The matching is then carried out again by LLM, which can also describe the assessment textually.
+LLM extracts skills and competencies from CVs (https://arxiv.org/abs/2402.03832), these extracted skills are then labeled with ESCOXLM-R. The job offer is labeled directly with ESCOXLM-R. The matching is then carried out again by LLM, which can also describe the assessment textually.
 
 Multilingual model -> was mainly tested with English and Spanish.
 
