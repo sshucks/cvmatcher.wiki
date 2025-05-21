@@ -1,30 +1,30 @@
-# Generelle Ansätze
+# General Approaches
 ## CV Retrieval System based on job description matching using hybrid word embeddings
--	Verwendet vortrainierte embeddings (CBOW – Word2Vec)
--	Trainiert eigene embeddings (domänenspezifischer Korpus)
--	Angleichen der Dimensionen mit PCA auf die vortrainierten embeddings
--	3 Methoden zum Kombinieren (Summe, gewichtete Summe, Selektion)
-Eigene embeddings wurden nur auf 5 verschiedene Jobs trainiert -> bei match mit solch einem Job -> eigens-trainierte embeddings, sonst vortrainierte embeddings
+- Uses pre-trained embeddings (CBOW - Word2Vec)
+- Trains own embeddings (domain-specific corpus)
+- Aligns the dimensions with PCA to the pre-trained embeddings
+- 3 methods for combining (sum, weighted sum, selection)
+Own embeddings were only trained on 5 different jobs -> if matched with such a job -> own-trained embeddings, otherwise pre-trained embeddings
 
-eigens-trainierte embeddings verbessern den score nur bei bereits bekannten cvs
+self-trained embeddings only improve the score for already known cvs
 
 
-## Vortrainiertes Modell auf ESCO:
--	Multilingual
--	Domänenspezifisch und somit leistungsstärker als einfache embeddings
+## Pre-trained model on ESCO:
+- Multilingual
+- Domain-specific and therefore more powerful than simple embeddings
 
 https://huggingface.co/jjzha/esco-xlm-roberta-large
 
 ## LLMs (Mixtral (8x7B))
 https://www.ijcai.org/proceedings/2024/1011.pdf
 
-Workflow mit ESCOXLM-R und Mistral LLM
+Workflow with ESCOXLM-R and Mistral LLM
 
 ![image](https://github.com/user-attachments/assets/9c89b87b-ccf9-4993-8ff7-137f9204a2fb)
 
-LLM extrahiert Skills und Kompetenzen aus CVs, diese extrahierten Skills werden dann mit ESCOXLM-R gelabelt. Das Jobangebot wird direkt mit ESCOXLM-R gelabelt. Das Matching wird dann wieder vom LLM durchgeführt welches auch textuell die Bewertung beschreiben kann.
+LLM extracts skills and competencies from CVs, these extracted skills are then labeled with ESCOXLM-R. The job offer is labeled directly with ESCOXLM-R. The matching is then carried out again by LLM, which can also describe the assessment textually.
 
-Modell multilingual -> wurde hauptsächlich mit Englisch und Spanisch getestet.
+Multilingual model -> was mainly tested with English and Spanish.
 
 
 # Embeddings
