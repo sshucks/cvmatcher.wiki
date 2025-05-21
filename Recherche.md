@@ -27,6 +27,29 @@ LLM extracts skills and competencies from CVs, these extracted skills are then l
 Multilingual model -> was mainly tested with English and Spanish.
 
 
+## Language independence:
+### Language agnostic
+There exist multilingual approaches, which do not need language uniform data:
+-	Embeddings: using multilingual embeddings is a language agnostic approach (for example with models like ESCO-XLM-Roberta-Large)
+-	LLM: LLMs can be used for tasks like Skill extraction, multilingual LLMs exist (ex. Mixtral 8x7b), but can benefit from explicitly knowing the language (ex. https://arxiv.org/abs/2402.03832 uses English prompts but includes the language of the data (example CV or job description) in the prompt)
+
+### Language detection
+https://medium.com/@monigrancharov/text-language-detection-with-python-beb49d9667b3
+In python there are multiple packages that can be used to detect language of a text
+
+![image](https://github.com/user-attachments/assets/d93a3402-bfc6-4093-9384-0b7d8f2ce10f)
+ 
+pop weighted means recall for each language is multipled by [its number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers).
+Average recall (probability of correctly identifying the language) of fasttext is best in all pop weighted categories but its slower than cld2.
+Cld2 is a c++ library, but there is a python bindings library which makes it usable in python (pycld2).
+
+Own experiments, to calculate the speed of language detection of an average cv:
+pycld2 vs fasttext
+
+
+### Machine Translation
+
+
 
 
 # Embeddings
