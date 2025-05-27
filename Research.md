@@ -190,49 +190,69 @@ Recommendation: Use a Cross-Encoder to annotate new CV–job pairs and train an 
 
 # Modelle
 Comparison of Models and Similarity Metrics for CV-Job Matching
-1.	Cosine + BERT
-•	Description: Uses the BERT model to convert text into vectors (embeddings), and then calculates the similarity between CV and Job Description vectors using Cosine Similarity.
-•	Advantages:
-•	Results are explainable.
-•	Fast and lightweight to execute.
-•	Limitations:
-•	Less accurate compared to newer models like SBERT.
+##1.	Cosine + BERT
+
+##Description:
+ Uses the BERT model to convert text into vectors (embeddings), and then calculates the similarity between CV and Job Description vectors using Cosine Similarity.
+
+Advantages:
+• Results are explainable.
+• Fast and lightweight to execute.
+
+Limitations:
+• Less accurate compared to newer models like SBERT.
 Reference: Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks
           https://arxiv.org/abs/1908.10084
- 2. SBERT (Sentence-BERT)
-•	Description: An optimized version of BERT for sentence comparison. Unlike regular BERT, its output vectors are directly comparable, without needing separate fine-tuning.
-•	Advantages:
+
+
+ ## 2. SBERT (Sentence-BERT)
+## Description: An optimized version of BERT for sentence comparison. Unlike regular BERT, its output vectors are directly comparable, without needing separate fine-tuning.
+
+Advantages:
 •	High accuracy.
 •	Explainable results.
 •	Supports pre-trained models.
 •	Reference: SBERT Paper
 https://aclanthology.org/D19-1410/
- 3. Siamese Network
-•	Description: A neural network architecture that processes two inputs in parallel to learn their similarity. It can be trained to match CVs and job postings.
-•	Advantages:
+
+## 3. Siamese Network
+## Description:
+ A neural network architecture that processes two inputs in parallel to learn their similarity. It can be trained to match CVs and job postings.
+
+Advantages:
 •	High performance, especially after training.
-•	Limitations:
+
+Limitations:
 •	Requires a large amount of data for training.
 •	Time-consuming to implement and test.
-•	Reference: Siamese Network
+
+Reference: Siamese Network
 •	https://en.wikipedia.org/wiki/Siamese_neural_network
- 4. ESCO-XLM-R
+
+ ## 4. ESCO-XLM-R
 •	Description: A multilingual Roberta model trained with EU standard occupational data (ESCO). It is used for skill annotation in CVs and job postings.
-•	Advantages:
+
+Advantages:
 •	High accuracy, especially for occupational data.
 •	Suitable for multiple languages.
-•	Limitations:
+
+Limitations:
 •	Requires GPU for execution.
 •	Reference: ESCO-XLM-R on HuggingFace
 https://huggingface.co/jjzha/esco-xlm-roberta-large
- 5. Mixtral (8x7B) LLM
-•	Description: An advanced language model (LLM) capable of extracting skills and abilities from CVs and analyzing semantic similarity with job descriptions.
-•	Advantages:
+
+## 5. Mixtral (8x7B) LLM
+##Description:
+An advanced language model (LLM) capable of extracting skills and abilities from CVs and analyzing semantic similarity with job descriptions.
+
+Advantages:
 •	Explainable output in text form ("why this CV is suitable").
-•	Limitations:
+
+Limitations:
 •	Requires very high computational resources.
 •	Slower processing speed.
-•	Reference: Mixtral Paper
+
+Reference: Mixtral Paper
 https://arxiv.org/abs/2401.04088
 
 
