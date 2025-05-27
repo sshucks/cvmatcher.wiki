@@ -234,6 +234,8 @@ https://huggingface.co/jjzha/esco-xlm-roberta-large
 •	Slower processing speed.
 •	Reference: Mixtral Paper
 https://arxiv.org/abs/2401.04088
+
+
 Conclusion
 Several models were compared for matching CVs with job descriptions. While Cosine + BERT is simple and explainable, SBERT and ESCO-XLM-R offer better performance and still remain interpretable. For best results, a hybrid of SBERT and ESCO-XLM-R is recommended
 
