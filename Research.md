@@ -190,9 +190,10 @@ Recommendation: Use a Cross-Encoder to annotate new CV–job pairs and train an 
 
 # Modelle
 Comparison of Models and Similarity Metrics for CV-Job Matching
-##1.	Cosine + BERT
 
-##Description:
+## 1. Cosine + BERT
+
+## Description:
  Uses the BERT model to convert text into vectors (embeddings), and then calculates the similarity between CV and Job Description vectors using Cosine Similarity.
 
 Advantages:
