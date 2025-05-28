@@ -165,28 +165,6 @@ This site—Hugging Face’s Models Hub—provides a comprehensive catalog of pr
 
 
 # Scoring Methoden
-[Cross-Encoder Data Annotation for Bi-Encoder Based Product Matching](https://aclanthology.org/2022.emnlp-industry.16.pdf)
-
-### Comparison of Cross-Encoder and Bi-Encoder for CV–Job Matching
-
-In the current system, candidate CVs and job requirement profiles are compared using embeddings and cosine similarity — following a Bi-Encoder architecture. This method is fast and scalable but may lack precision.
-
-Based on the study "Cross-Encoder Data Annotation for Bi-Encoder Based Product Matching" (EMNLP 2022), a hybrid strategy was proposed to combine the strengths of both models:
-
-A Cross-Encoder, which jointly encodes both inputs and captures deeper contextual information, is used to annotate or refine training data.
-
-This annotated data is then used to train a new Bi-Encoder, resulting in significant performance gains.
-
-Key Insights:
-Without human-labeled data, Cross-Encoder annotation improves Bi-Encoder accuracy by +4%.
-
-When human labels exist, combining them with Cross-Encoder predictions (intersection) improves accuracy by +2%.
-
-The Cross-Encoder acts as a “teacher” model, enhancing training quality without sacrificing speed at inference time.
-
-Recommendation: Use a Cross-Encoder to annotate new CV–job pairs and train an updated Bi-Encoder with this refined dataset to enhance both accuracy and scalability.
-
-
 
 # Modelle
 
