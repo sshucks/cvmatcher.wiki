@@ -279,6 +279,8 @@ Table 1: Comparative Analysis of Deep Learning Models for Semantic Matching Task
 
 Table2
 ![Screenshot 2025-05-28 103538](https://github.com/user-attachments/assets/1a0e288a-4cca-4c4a-b98c-596a18a01ca9)
+[Data Mining: Concepts and Techniques](https://www.sciencedirect.com/book/9780123814791/data-mining-concepts-and-techniques)
+
 
 Cosine Similarity is ideal for measuring angular similarity, particularly in text mining tasks, because it normalizes for vector magnitude.
 Euclidean Distance is best for straightforward numeric comparisons but may distort results if data are not properly scaled.
