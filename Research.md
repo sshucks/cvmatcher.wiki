@@ -259,6 +259,10 @@ https://arxiv.org/abs/2401.04088
 
 Conclusion
 Several models were compared for matching CVs with job descriptions. While Cosine + BERT is simple and explainable, SBERT and ESCO-XLM-R offer better performance and still remain interpretable. For best results, a hybrid of SBERT and ESCO-XLM-R is recommended
+
+
+
+
 Table 1: Comparative Analysis of Deep Learning Models for Semantic Matching Tasks
 
 ![Screenshot 2025-05-27 222413](https://github.com/user-attachments/assets/eb2d05e4-323d-42df-b9f6-11df1b656c26)
