@@ -189,6 +189,9 @@ Recommendation: Use a Cross-Encoder to annotate new CV–job pairs and train an 
 
 
 # Modelle
+
+### I examined the models from two perspectives: Similarity Metrics and Deep Learning.
+
 Comparison of Models and Similarity Metrics for CV-Job Matching
 
 ## 1. Cosine + BERT
