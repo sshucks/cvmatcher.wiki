@@ -96,6 +96,7 @@ Paper: CareerBERT: Matching resumes to European Skills
 Link: https://www.sciencedirect.com/science/article/pii/S0957417425006657?ref=pdf_download&fr=RR-2&rr=946d1b80f8f25aab
 
 
+![Screenshot 2025-05-28 124656](https://github.com/user-attachments/assets/727ae718-10be-4cff-b2b1-463a96e4b0c1)
 
 # Scoring Methoden
 
