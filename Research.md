@@ -97,6 +97,7 @@ Link: https://www.sciencedirect.com/science/article/pii/S0957417425006657?ref=pd
 
 
 ![Screenshot 2025-05-28 124656](https://github.com/user-attachments/assets/727ae718-10be-4cff-b2b1-463a96e4b0c1)
+![Screenshot 2025-05-28 131058](https://github.com/user-attachments/assets/940a67bf-61d6-4776-b59c-c695dc66c1e0)
 
 # Scoring Methoden
 
