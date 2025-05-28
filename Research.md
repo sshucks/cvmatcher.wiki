@@ -268,7 +268,7 @@ Several models were compared for matching CVs with job descriptions. While Cosin
 
 Table 1: Comparative Analysis of Deep Learning Models for Semantic Matching Tasks
 
-![Screenshot 2025-05-27 222413](https://github.com/user-attachments/assets/eb2d05e4-323d-42df-b9f6-11df1b656c26)
+![Screenshot 2025-05-28 104042](https://github.com/user-attachments/assets/2a4eb872-cf24-4e5f-aca8-3a962dd618a4)
 
 
 
@@ -277,7 +277,7 @@ Table 1: Comparative Analysis of Deep Learning Models for Semantic Matching Task
 
 [Data clustering: 50 years beyond K-means](https://www.sciencedirect.com/science/article/pii/S0167865509002323?via%3Dihub)
 
-
+Table2
 ![Screenshot 2025-05-28 103538](https://github.com/user-attachments/assets/1a0e288a-4cca-4c4a-b98c-596a18a01ca9)
 
 Cosine Similarity is ideal for measuring angular similarity, particularly in text mining tasks, because it normalizes for vector magnitude.
