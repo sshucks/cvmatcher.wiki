@@ -59,108 +59,41 @@ deep-translator: Automatic language detection, can translate batches, support fo
 
 
 # Embeddings
-## SkillBERT
-**Source**:
-[SKILLBERT: "SKILLING" THE BERT TO CLASSIFY  SKILLS!](https://openreview.net/pdf?id=TaUJl6Kt3rW)
+## Comparative Analysis: BERT vs. JobBERT, SkillBERT, CareerBERT
 
-Currently Used Model
-Model: bert-base-german-cased
-Type: General-purpose language model
-Limitation: Not specialized in professional or skill-related data → lower accuracy
+## 1.Google BERT (bert-base-german-cased)
+Description: A general-purpose BERT model pre-trained on a large corpus of text in German. It is not specialized for any specific domain, including job data.
+Use Cases: Suitable for a variety of natural language processing tasks but may lack precision in specialized contexts like job matching.
 
-SkillBERT – Specialized BERT Model for Job Data
-Trained on: 700,000 job postings & 2,997 individual skills
-Goal: Mapping skills to 40 competence groups
-
+## 2.SkillBERT
+Description: A specialized BERT model designed specifically for classifying professional skills based on job postings.
+Training Data: Trained on 700,000 job postings and 2,997 individual skills.
 Advantages:
+Higher accuracy in classifying professional skills.
+Differentiates between "core" and "fringe" skills.
+Source:
+Paper: SKILLBERT: "SKILLING" THE BERT TO CLASSIFY SKILLS
+Link: https://openreview.net/pdf?id=TaUJl6Kt3rW
 
-Higher accuracy in classifying professional skills
+## 3.JobBERT
+Description: A neural model focused on understanding and normalizing job titles to standardized formats.
+Working Method: Enhances a pre-trained BERT model with skill label co-occurrence information extracted from job postings.
+Advantages:
+Utilizes distant supervision, eliminating the need for large datasets of manually labeled job titles.
+Significant improvements in job title normalization tasks.
+Source:
+Paper: JobBERT: Understanding Job Titles through Skills
+Link: https://arxiv.org/pdf/2109.09605
 
-Differentiates between “core” and “fringe” skills
-
-Supported by additional features such as similarity scores and clustering
-
-
-
-## JobBERT
-[JobBERT:  Understanding Job Titles through Skills](https://arxiv.org/pdf/2109.09605)
-JobBERT is a neural representation model designed to understand and model job titles.
-Its main goal is the normalization of job titles—that is, converting various, often non-standardized job title formats into a standardized and comprehensible form. This is highly valuable for various HR processes such as online recruitment, internal organization, and the extraction of meaningful information.
-
-How does it work?
-JobBERT is based on the assumption that skills are the essential components that define a job. The model creates vector representations of job titles by enhancing a pre-trained language model (such as BERT) with co-occurrence information from skill labels extracted from job postings. In other words, JobBERT learns to understand the meaning of a job title through the skills typically associated with that position.
-
-A key feature of JobBERT is the use of a distant supervision approach. This means the model doesn’t require a large dataset of manually labeled job titles for training. Instead, existing job postings that contain job titles and skill descriptions are used to automatically generate training data.
-
-The JobBERT model consists of a BERT-based encoder that generates vector representations of job titles. The mapping of a job title to standardized titles is based on proximity within the vector space of these representations. The model also includes a gating mechanism that allows it to ignore irrelevant words in the job title (such as locations) and assign more weight to the important ones.
-
-Results and Achievements:
-The paper shows that JobBERT leads to significant improvements in the task of job title normalization compared to using generic sentence encoders. The authors have also introduced a new evaluation benchmark for job title normalization, enabling comparison and benchmarking of different methods.
-
-In summary, JobBERT provides an effective and efficient solution to the problem of job title normalization. By understanding the skills associated with professions and using distant supervision, it overcomes the limitations of previous methods.
-
-## CareerBert
-[CareerBERT: Matching resumes to ESCO jobs ](https://pdf.sciencedirectassets.com/271506/1-s2.0-S0957417425X00075/1-s2.0-S0957417425006657/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEF0aCXVzLWVhc3QtMSJHMEUCIGeVKCNlcykDLrVWYvcQCt5xr39C46ncBjQPHwH99grDAiEA63K1oOAmRvh41A2DmhGOXyNdY6g9gjyC2%2FE6EdMGIbEqswUIFhAFGgwwNTkwMDM1NDY4NjUiDOfmiGe9Cuph0JydDyqQBQebq%2BRgMNRgreewvG6qpWSAde9RlQwvz7C6QGy9g5NvwycDZJMW89LiD5AUvIFDSCuWTEBUGAavWVX6ry9OFWliENLfFN0BufVz%2Fxwhr2GehueaGJtJu%2BDJo3FWmkOycWCMcX69OKXDxH1kia%2FW0RXuV569GqYdDq3hmgqx5L02hZkwaEWOWVkrqgm4as%2BOS0P9EL6C4GezakyKUXY6tXVqRHUNiRntBBkgSGkrQJXT2gMy8Yq%2BaNQI4GgojvImPjpH9DXYs4%2BC%2B%2FRJhMYJeRW9RzoVR3BZgDcdNjBOcQAB0e4wol6yDqtl06My4LKJ8yAgkoANbj56g2SlAxiHx8tC04GsOqwh63sJ6poUco%2BL3qGJN8VtuK2W%2Fq%2FQC%2BKvTgoqI12b5alszIFsjIppQjLj7Nuf7aebgCF7%2FkdbUzcuiFY69OjA0cv57dqZeZ2SALK92sw0k9PiLS1yuSLx5oR0Yqz7oigVjlVCJpl36oFuoeHcqaWXvWXK0%2FQdZRqSFhc6ABm1IIdaYVa4MHvp0couJrU2bUU47iiUyIYkqc4IZbMKOlIkE%2BncE1LfrxrS70SAOdbImVIDr3Bc3BWkihyQYoJIqDD2kZTMsOxvFSGBdiGllw0FyQnCFGjmyCLMJl1OK6KItUpxixf%2BRZ7zFfo1BA2Z9KXlC%2FUpu6UTqd6uJ6Nj%2Fn5DFUy9G1cagYssQ8o8jrCYkP1SDlMVBE04ARMnarvnh4b7s0VIYkyQlNs5zb61B1jsR%2Fc5akJd8u1%2Bpwt1gkkmkXBbhvcx1GdnXsHukuvcPS4szeV6BMTKcaM%2BeOop1ZpS30Ajjif9wvqvv5Yl8PakDh03L0CLvShtOerZ2cvwcI52GHyCcUOWajNzMIicksEGOrEB1XRdrK39BPLF0yeO%2F0qCnyUwQdjScCRZmhPGrZCb6fQXEgWCBKfNeFs5LvRDuSjWO6jyXktc0h8QAqsmubmReZ18WxOZgMSJEpOaYgqFXGqJMjbm9boQ2b1eB%2FMKPaL4jXriMh68xPT%2FiXfa7n480jiFXoBJgpIgMMlml6a3fJGVCuZEfB2rUcjnIJh5OZ5H0EkpWANqejHDT5nr3mRY5utihgI9tfiGeFghCkgEL5sS&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250514T135925Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYWIPG7YHC%2F20250514%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=97c0f9e112d85c80ec64f1f836e730218312ccfd97bb2a46850d4023691d6323&hash=f4932f780df4ae68d63b3ce70e15a905411b33b20b087cb4e2fde5ec8d807685&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0957417425006657&tid=spdf-e61186a7-3be3-413a-adde-a6049d2d6708&sid=b65061724671a34f551bd13603948d771881gxrqb&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=011358560604040654&rr=93faea7eee7c5baa&cc=at)
-
- CareerBERT is an innovative approach to job recommendation systems.
-It helps generate more accurate and comprehensive job recommendations based on unstructured text data, such as résumés (CVs).
-
-Core Approach:
-The model focuses on matching résumés and ESCO jobs (ESCO stands for European Skills, Competences, Qualifications and Occupations) in a shared embedding space. This is done by transforming both résumés and jobs (or ESCO job classifications) into vectors within this common space.
-
-CareerBERT is based on the Sentence-BERT (SBERT) architecture, which itself is built upon BERT. SBERT is well-suited for generating semantically meaningful vector representations (embeddings) of sentences and longer texts.
-
-Data Sources:
-For training, the article uses a combination of data from the ESCO taxonomy (which provides a standardized framework for describing occupations) and job postings from EURopean Employment Services (EURES) (which provide real-world examples of job descriptions).
-
-Training Method:
-The model is trained to create representations of résumés and jobs in a shared embedding space, such that similar items (matching résumés and jobs) lie close together in the vector space. The article describes a method for generating the training dataset that involves combining job titles with related information from ESCO data (such as skills, synonyms, and descriptions). It also involves computing "job posting centroids" and "job centroids" from EURES data.
-
-Results and Comparisons:
-In the experiments, CareerBERT—especially when using jobGBERT as a base model—outperformed traditional and some state-of-the-art embedding methods in matching EURES job postings to ESCO job descriptions.
-A human evaluation using real résumés and HR experts confirmed the effectiveness of CareerBERT in generating relevant job recommendations. 
-
-
-## Bert Modell 
-[Enhancing Job Matching Through Natural  Language Processing: A BERT-based Approach](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10939860)
-Basierend auf diesem Artikel sind die folgenden nützlichen Informationen über BERT enthalten:
-
-Improved Contextual Language Understanding:
-BERT enhances machines’ ability to understand language in context.
-
-Training on Large Text Corpora:
-BERT has been trained on massive amounts of text, enabling it to capture complex details of language.
-
-Versatile Applications in NLP:
-This property makes BERT highly versatile for various natural language processing (NLP) tasks.
-
-Adaptability and Superior Performance:
-BERT’s main strength lies in its adaptability to specific needs, which allows for superior performance in targeted applications. This adaptability sets it apart from many other algorithms.
-
-Precise Matching in Job Recommendation Systems:
-In job recommendation systems, BERT provides precise matches by encoding job descriptions and user résumés into semantically meaningful representations using deep learning models. This improves the relevance and quality of job recommendations.
-
-Superior Performance in Evaluation:
-Compared to cosine similarity and Jaccard similarity techniques (as mentioned in this article), BERT has demonstrated overall superior performance. Its high recall rate and F1 score highlight its strong ability to accurately identify the most similar entities. BERT's cutting-edge contextual understanding and representation make it the most effective method for evaluating text similarity.
-
-Use in Personalized Job Recommendations:
-The system presented in this article uses BERT to provide personalized job recommendations based on résumé data and trends in job descriptions.
-## Comparison of Models: BERT vs. JobBERT, SkillBERT, CareerBERT
-[Hugging Face](https://huggingface.co/models)
-
-This site—Hugging Face’s Models Hub—provides a comprehensive catalog of pre-trained language models. You can browse every available model and view detailed metadata, including the languages each model supports. Based on the supported-language information listed there, I have created the comparison table above.
-
-
-
-
-
-![Screenshot 2025-05-21 143038](https://github.com/user-attachments/assets/a9cb0b2b-982e-4142-8e63-ec4a2d64122e)
-
-
-
-
-
-
+## 4. CareerBERT
+Description: Tailored for job recommendation systems, focusing on matching résumés to ESCO jobs.
+Training Data: Combines ESCO taxonomy and job postings from European Employment Services (EURES).
+Advantages:
+Creates a shared embedding space for matching résumés and jobs.
+Outperforms traditional embedding methods in job matching tasks.
+Source:
+Paper: CareerBERT: Matching resumes to European Skills
+Link: https://www.sciencedirect.com/science/article/pii/S0957417425006657?ref=pdf_download&fr=RR-2&rr=946d1b80f8f25aab
 
 
 
