@@ -51,12 +51,22 @@ Easy to install (pip install pycld2), immediately worked, tested on 12 german cv
 ### Machine Translation
 Another approach would be to translate to a target language for processing (in our case either English or German), this would give the benefit of more models to choose from. The embeddings below work either on English or German but aren't multilingual, so this would be the only way to use those for multiple languages.
 
+
+Risks of Machine Translation:
+
+Machine translation isn't always accurate. In our case the biggest risk is a too literal translation of "normalized Terms". For example: "master of science" - "Meister der Naturwissenschaften" or "mittlere Reife" - "medium maturity".
+
+
 DeepL has an API for translation -> but it is costly, with the free version we could only translate 500 000 characters, which gets us around 100 cvs -> not enough.
 
 There are python libraries for translating text (pip install deep-translator), those use diverse online translators for example google translate -> can those be used for our data? (data security)
 
 deep-translator: Automatic language detection, can translate batches, support for multiple different online translators as well as chatgpt, ToDo test how well it works 
 
+## Explainability
+Score doesn't need to be 100% understandable but should be somewhat understandable.
+- LLMs (Mixtral (8x7B)) can textually describe why a candidate is a good fit -> seems understandable for user but is actually a black-box-model
+- Calculating score with a weighted sum of different scores (like currently) -> understandable as far as understanding whether for example skills or professional experience align more with the requirements however the single scores are also not fully understandable for a user (embeddings, distance, ...)
 
 # Embeddings
 ## Comparative Analysis: BERT vs. JobBERT, SkillBERT, CareerBERT
