@@ -256,3 +256,31 @@ ESCO is developed for Europe, O\*NET for the US, the priorities and requirements
 ESCO supports 27 languages, O\*NET is only available in English
 
 A mapping from ESCO to O\*NET was developed, where at least one O\*NET profession was mapped to each ESCO profession (https://esco.ec.europa.eu/en/about-esco/data-science-and-esco/crosswalk-between-esco-and-onet). This would also make it possible to use both ontologies. For example, first ESCO for language inclusivity and then mapping to O\*NET for extended properties and requirements.
+
+# Parsing der CVs
+https://aclanthology.org/C18-1326/
+[A Survey on Open Information Extraction](https://aclanthology.org/C18-1326.pdf)
+
+I analyze this task from two perspectives: research and the testing of CVs:
+
+## 1. Degrees (Abschlüsse) Are Omitted
+
+One key issue with Fecher-API is its inability to consistently extract academic degrees (e.g., "Bachelor of Science"). The paper discusses the limitations of Named Entity Recognition (NER) in handling diverse and complex entity types in unstructured web data:
+“Named Entity Recognition (NER) is unsuitable to target the variety and complexity of entity types on the Web.”
+→ Page 1, Lines 59–63
+This suggests that standard NER tools may fail to recognize that terms such as “B.Sc.” or “Studium der Informatik” refer to academic qualifications.
+
+## 2. Skills Are Incorrectly Assigned
+
+The paper emphasizes that many OpenIE systems rely on shallow linguistic methods, such as part-of-speech tagging, instead of deeper semantic analysis:
+“…such tools should be avoided in favor of shallow parsing methods such as part-of-speech (POS) taggers.”
+→ Page 1, Lines 63–67
+This indicates that systems like Fecher may misclassify skills such as “Python” or “Teamwork” due to a lack of contextual and semantic understanding.
+
+## 3. Multi-Column CVs Cause Extraction Errors
+
+While the paper does not directly mention multi-column CVs, it does highlight that most OpenIE approaches are designed for flat, simple text and perform poorly on structurally complex documents:
+“…recent approaches frequently rely on the output of a dependency parser … thereby hurting the domain-independence and efficiency assumptions.”
+→ Page 2, Lines 8–11
+ This implies that layout-sensitive formats, such as multi-column résumés, likely fall outside the processing capabilities of standard OpenIE-based APIs like Fecher.
+
