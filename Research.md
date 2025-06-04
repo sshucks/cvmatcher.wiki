@@ -262,6 +262,8 @@ https://aclanthology.org/C18-1326/
 [A Survey on Open Information Extraction](https://aclanthology.org/C18-1326.pdf)
 
 I analyze this task from two perspectives: research and the testing of CVs:
+## Test-analysis Table:
+TBD
 
 ## 1. Degrees (Abschlüsse) Are Omitted
 
@@ -283,4 +285,12 @@ While the paper does not directly mention multi-column CVs, it does highlight th
 “…recent approaches frequently rely on the output of a dependency parser … thereby hurting the domain-independence and efficiency assumptions.”
 → Page 2, Lines 8–11
  This implies that layout-sensitive formats, such as multi-column résumés, likely fall outside the processing capabilities of standard OpenIE-based APIs like Fecher.
+
+## Solution:
+https://openbiomedicalengineeringjournal.com/VOLUME/18/ELOCATOR/e18741207289680
+Exploring Biomedical Named Entity Recognition via SciSpaCy and BioBERT Models
+
+TBD
+
+
 
