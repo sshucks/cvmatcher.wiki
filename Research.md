@@ -257,6 +257,11 @@ ESCO supports 27 languages, O\*NET is only available in English
 
 A mapping from ESCO to O\*NET was developed, where at least one O\*NET profession was mapped to each ESCO profession (https://esco.ec.europa.eu/en/about-esco/data-science-and-esco/crosswalk-between-esco-and-onet). This would also make it possible to use both ontologies. For example, first ESCO for language inclusivity and then mapping to O\*NET for extended properties and requirements.
 
+## ELM: Europass Learning Model Ontology
+https://europa.eu/europass/elm-browser/documentation/rdf/ontology/documentation/elm.html#/
+
+The ELM is an ontology for the educational sector. It can be linked to ESCO. 
+
 # Parsing der CVs
 https://aclanthology.org/C18-1326/
 [A Survey on Open Information Extraction](https://aclanthology.org/C18-1326.pdf)
