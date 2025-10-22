@@ -61,19 +61,23 @@ hyper_params: {
 
 5. Metriken
 	Output-Score durch threshold in zwei Klassen einteilen (eingeladen/nicht eingeladen)
-	—> Accuracy, Sensitivity, Specificity
+        —> Accuracy, Sensitivity, Specificity
+
+        Maximize Diff of Mean Scores between Classes
+ 
+
 
 # Combinations
 
 Parse Requirements | Parse CVs | Matching |   |  
 -- | -- | -- | -- | --
-LLM | LLm | LLM |   |  
+LLM | LLM | LLM |   |  
 none | none | LLM |   |  
 LLM | LLM | JobBert |   |  
 LLM + ESCO | LLM + ESCO | ESCO Schnittmenge |   |  
-LLM + ESCO | LLM + ESCO | JobBert Similarity |   |  
+LLM + ESCO | LLM + ESCO | JobBert |   |  
 LLM + ESCO | LLM + ESCO | LLM |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
+Previous Group| Fecher API | LLM |   |  
+Previous Group | Fecher API | JobBert|   |  
+ | | |   |  
 
