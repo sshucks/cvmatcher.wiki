@@ -60,8 +60,11 @@ hyper_params: {
 	double [0,1]
 
 5. Metriken
+
 	Output-Score durch threshold in zwei Klassen einteilen (eingeladen/nicht eingeladen)
+	
 	—> Accuracy, Sensitivity, Specificity
+	
 	Maximize Diff of Mean Scores between Classes
  
 
