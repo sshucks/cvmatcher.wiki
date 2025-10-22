@@ -42,7 +42,8 @@ Output: Dict
 hyper_params: {
 	„llm_model“: string[],
 	„esco_threshold“: float[],
-	„esco_hierarchyDecay“: float[]
+	„esco_hierarchyDecayOcc“: float[],
+	„esco_hierarchyDecaySkill“: float[]
 }
 
 1. Parsing Requirement
