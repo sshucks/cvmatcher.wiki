@@ -8,7 +8,10 @@ Output: Dict
 
 	„industry_skills“: [string] (LLM parsing, ESCO embedding)
 	„non_industry_skills!: [string] (LLM, ESCO embedding)
-	„eduction“: [string]
+	„education“: 
+		"field of study": [string]
+		"level": string
+
 	„job_title“: [string]
 	„professional_experience“: [dict]
 		„duration“: DateTime delta (berechnen)
@@ -30,7 +33,10 @@ Output: Dict
 		„date_of_birth“: DateString
 	„industry_skills“: [string] (LLM parsing, ESCO embedding)
 	„non_industry_skills!: [string] (LLM, ESCO embedding)
-	„eduction“: [string]
+	„education“: [dict]
+		"field of study": string
+		"level": string
+		"completed": bool
 	„professional_experience“: [dict]
 		„duration“: DateTime delta (berechnen)
 		„industry“:string
