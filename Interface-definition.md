@@ -40,9 +40,9 @@ Output: Dict
 # Matching-Pipeline
 
 hyper_params: {
-	„esco_threshold“: float[],
 	„llm_model“: string[],
-	
+	„esco_threshold“: float[],
+	„esco_hierarchyDecay“: float[]
 }
 
 1. Parsing Requirement
