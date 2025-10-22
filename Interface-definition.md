@@ -10,7 +10,7 @@ Output: Dict
 	„non_industry_skills!: [string] (LLM, ESCO embedding)
 	„education“: 
 		"field of study": [string]
-		"level": string
+		"degree": string
 
 	„job_title“: [string]
 	„professional_experience“: [dict]
@@ -35,8 +35,7 @@ Output: Dict
 	„non_industry_skills!: [string] (LLM, ESCO embedding)
 	„education“: [dict]
 		"field of study": string
-		"level": string
-		"completed": bool
+		"degree": string
 	„professional_experience“: [dict]
 		„duration“: DateTime delta (berechnen)
 		„industry“:string
