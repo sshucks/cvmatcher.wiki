@@ -52,26 +52,26 @@ hyper_params: {
 }
 
 1. Parsing Requirement
-	LLM (+ESCO)
+	* LLM (+ESCO)
 
 2. Parsing CVs
-	LLM (+ESCO)
+	* LLM (+ESCO)
 
 3. Matching
-	ESCO - Schnittmenge (Ganz oder pro Area)
-	JobBert - Similarity-Score 
-	LLM
+	* ESCO - Schnittmenge (Ganz oder pro Area)
+	* JobBert - Similarity-Score 
+	* LLM
 
 4. Output
-	double [0,1]
+	* double [0,1]
 
 5. Metriken
 
-	Output-Score durch threshold in zwei Klassen einteilen (eingeladen/nicht eingeladen)
+	* Output-Score durch threshold in zwei Klassen einteilen (eingeladen/nicht eingeladen)
 	
-	—> Accuracy, Sensitivity, Specificity
+	* —> Accuracy, Sensitivity, Specificity
 	
-	Maximize Diff of Mean Scores between Classes
+	* Maximize Diff of Mean Scores between Classes
  
 
 
